@@ -1,316 +1,936 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="দারুসসালাম ইসলামিক স্কুল ও মাদরাসা — দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে একটি আদর্শ শিক্ষাপ্রতিষ্ঠান।">
-  <title>দারুসসালাম ইসলামিক স্কুল ও মাদরাসা</title>
+  <meta name="description" content="দারুসসালাম ইসলামিক একাডেমি — দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে আন্তর্জাতিক মানের শিক্ষাপ্রতিষ্ঠান।">
+  <meta name="theme-color" content="#0f5132">
+  <title>দারুসসালাম ইসলামিক একাডেমি | Darussalam Islamic Academy</title>
 
-  <!-- Google Fonts: Hind Siliguri (বাংলা) + Poppins (ইংরেজি) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- ========== HEADER / NAVBAR ========== -->
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2C12 2 8 5 8 9c0 2 1.5 3.5 3 4V21H7a2 2 0 0 1-2-2V9l-3 4V7l3-3h2"/>
+          <path d="M12 2c0 0 4 3 4 7 0 2-1.5 3.5-3 4V21h4a2 2 0 0 0 2-2V9l3 4V7l-3-3h-2"/>
+        </svg>
+      </div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
 
-      <!-- লোগো -->
-      <a href="#" class="brand">
-        <span class="brand-icon">
-          <!-- SVG: মসজিদ আইকন -->
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:01701901976" class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          01701-901976
+        </a>
+        <a href="mailto:info@darussalam.edu" class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          info@darussalam.edu
+        </a>
+        <span class="topbar-item topbar-hide-mobile">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          শনি-বৃহস্পতি: সকাল ৮টা - বিকাল ৪টা
+        </span>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="bn">বাংলা</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <span class="topbar-divider" aria-hidden="true"></span>
+        <div class="topbar-socials" aria-label="Social">
+          <a href="#" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12H16l-.4 3h-2.2v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-4-.5-5.9c-.3-1-1-1.7-2-2C18.6 3.6 12 3.6 12 3.6s-6.6 0-8.5.5c-1 .3-1.7 1-2 2C1 8 1 12 1 12s0 4 .5 5.9c.3 1 1 1.7 2 2 1.9.5 8.5.5 8.5.5s6.6 0 8.5-.5c1-.3 1.7-1 2-2 .5-1.9.5-5.9.5-5.9zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 2C12 2 8 5 8 9c0 2 1.5 3.5 3 4V21H7a2 2 0 0 1-2-2V9l-3 4V7l3-3h2"/>
             <path d="M12 2c0 0 4 3 4 7 0 2-1.5 3.5-3 4V21h4a2 2 0 0 0 2-2V9l3 4V7l-3-3h-2"/>
-            <line x1="12" y1="21" x2="12" y2="13"/>
           </svg>
         </span>
-        <span class="brand-text">
+        <span class="logo-text">
           <strong>দারুসসালাম</strong>
-          <small>ইসলামিক স্কুল ও মাদরাসা</small>
+          <small>Islamic Academy</small>
         </span>
       </a>
 
-      <!-- ডেস্কটপ নেভিগেশন -->
-      <nav class="main-nav" id="mainNav" aria-label="প্রধান মেনু">
+      <nav class="nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link active">হোম</a></li>
-          <li><a href="#about" class="nav-link">আমাদের সম্পর্কে</a></li>
-          <li><a href="#academics" class="nav-link">একাডেমিক</a></li>
-          <li><a href="#teachers" class="nav-link">শিক্ষকমণ্ডলী</a></li>
-          <li><a href="#contact" class="nav-link">যোগাযোগ</a></li>
+          <li class="nav-item"><a href="#home" class="nav-link active">হোম</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="#about" class="nav-link">আমাদের সম্পর্কে <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#about">আমাদের পরিচয়</a></li>
+              <li><a href="#about">লক্ষ্য ও উদ্দেশ্য</a></li>
+              <li><a href="#faculty">শিক্ষকমণ্ডলী</a></li>
+              <li><a href="#partners">অংশীদার প্রতিষ্ঠান</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#programs" class="nav-link">প্রোগ্রাম <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#programs">প্রাক-প্রাথমিক</a></li>
+              <li><a href="#programs">প্রাথমিক শাখা</a></li>
+              <li><a href="#programs">হিফজুল কুরআন</a></li>
+              <li><a href="#programs">মহিলা মাদরাসা</a></li>
+              <li><a href="#programs">আধুনিক শিক্ষা</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="#faculty" class="nav-link">শিক্ষকমণ্ডলী</a></li>
+          <li class="nav-item"><a href="#events" class="nav-link">ইভেন্ট</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">আরও <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#gallery">গ্যালারি</a></li>
+              <li><a href="#testimonials">শিক্ষার্থীদের মতামত</a></li>
+              <li><a href="#faq">সাধারণ প্রশ্ন</a></li>
+              <li><a href="#contact">যোগাযোগ</a></li>
+            </ul>
+          </li>
         </ul>
       </nav>
 
-      <!-- ডেস্কটপ CTA বাটন -->
-      <a href="#contact" class="btn btn-primary header-cta">ভর্তি হোন</a>
-
-      <!-- হ্যামবার্গার বাটন (মোবাইল) -->
-      <button class="hamburger" id="hamburgerBtn" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="mobileMenu">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
-
+      <div class="header-actions">
+        <button type="button" class="icon-btn search-toggle" id="searchToggle" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="#admission" class="btn btn-primary btn-sm header-cta">ভর্তি হোন</a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- মোবাইল মেনু ওভারলে -->
+  <!-- ============ MOBILE MENU ============ -->
   <div class="mobile-overlay" id="mobileOverlay"></div>
-
-  <!-- মোবাইল সাইড মেনু -->
   <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <div class="mobile-menu-header">
-      <span class="brand-text">
-        <strong>দারুসসালাম</strong>
-        <small>ইসলামিক স্কুল ও মাদরাসা</small>
-      </span>
-      <button class="mobile-close" id="mobileCloseBtn" aria-label="মেনু বন্ধ করুন">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <a href="#home" class="logo">
+        <span class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C12 2 8 5 8 9c0 2 1.5 3.5 3 4V21H7a2 2 0 0 1-2-2V9l-3 4V7l3-3h2"/>
+            <path d="M12 2c0 0 4 3 4 7 0 2-1.5 3.5-3 4V21h4a2 2 0 0 0 2-2V9l3 4V7l-3-3h-2"/>
+          </svg>
+        </span>
+        <span class="logo-text"><strong>দারুসসালাম</strong><small>Islamic Academy</small></span>
+      </a>
+      <button type="button" class="mobile-close" id="mobileClose" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
     </div>
-    <ul class="mobile-nav-list">
-      <li><a href="#home" class="mobile-nav-link active">হোম</a></li>
-      <li><a href="#about" class="mobile-nav-link">আমাদের সম্পর্কে</a></li>
-      <li><a href="#academics" class="mobile-nav-link">একাডেমিক</a></li>
-      <li><a href="#teachers" class="mobile-nav-link">শিক্ষকমণ্ডলী</a></li>
-      <li><a href="#contact" class="mobile-nav-link">যোগাযোগ</a></li>
-    </ul>
-    <a href="#contact" class="btn btn-primary mobile-cta">ভর্তি হোন</a>
+    <nav class="mobile-nav">
+      <ul>
+        <li><a href="#home" class="mobile-link active">হোম</a></li>
+        <li><a href="#about" class="mobile-link">আমাদের সম্পর্কে</a></li>
+        <li><a href="#programs" class="mobile-link">প্রোগ্রাম</a></li>
+        <li><a href="#faculty" class="mobile-link">শিক্ষকমণ্ডলী</a></li>
+        <li><a href="#events" class="mobile-link">ইভেন্ট</a></li>
+        <li><a href="#gallery" class="mobile-link">গ্যালারি</a></li>
+        <li><a href="#testimonials" class="mobile-link">মতামত</a></li>
+        <li><a href="#faq" class="mobile-link">সাধারণ প্রশ্ন</a></li>
+        <li><a href="#contact" class="mobile-link">যোগাযোগ</a></li>
+      </ul>
+    </nav>
+    <a href="#admission" class="btn btn-primary mobile-cta">ভর্তি হোন</a>
+    <div class="mobile-menu-footer">
+      <a href="tel:01701901976" class="topbar-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        01701-901976
+      </a>
+    </div>
   </aside>
 
-  <!-- ========== MAIN CONTENT ========== -->
+  <!-- ============ SEARCH OVERLAY ============ -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <button type="button" class="search-close" id="searchClose" aria-label="Close search">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="search-content">
+      <h2>আপনি কী খুঁজছেন?</h2>
+      <form class="search-form" role="search" onsubmit="return false;">
+        <input type="search" placeholder="প্রোগ্রাম, শিক্ষক, ইভেন্ট খুঁজুন..." aria-label="Search">
+        <button type="submit" aria-label="Search">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </form>
+      <div class="search-suggestions">
+        <span>জনপ্রিয়:</span>
+        <button type="button">হিফজ প্রোগ্রাম</button>
+        <button type="button">ভর্তি ফর্ম</button>
+        <button type="button">শিক্ষকমণ্ডলী</button>
+        <button type="button">ফি স্ট্রাকচার</button>
+      </div>
+    </div>
+  </div>
+
   <main>
 
-    <!-- হিরো সেকশন -->
+    <!-- ============ HERO SLIDER ============ -->
     <section class="hero" id="home">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <span class="hero-badge">✦ দ্বীনি ও আধুনিক শিক্ষার সমন্বয়</span>
-          <h1 class="hero-title">আপনার সন্তানের জন্য <span class="highlight">আদর্শ শিক্ষা প্রতিষ্ঠান</span></h1>
-          <p class="hero-desc">দারুসসালাম ইসলামিক স্কুল ও মাদরাসা — যেখানে কুরআন-সুন্নাহর আলোকে গড়ে ওঠে আগামীর আলেম ও আদর্শ নাগরিক।</p>
-          <div class="hero-actions">
-            <a href="#academics" class="btn btn-primary">একাডেমিক বিভাগ দেখুন</a>
-            <a href="#contact" class="btn btn-outline">যোগাযোগ করুন</a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat"><strong>২০+</strong><span>অভিজ্ঞ শিক্ষক</span></div>
-            <div class="stat"><strong>৫০০+</strong><span>শিক্ষার্থী</span></div>
-            <div class="stat"><strong>১০+</strong><span>বছরের অভিজ্ঞতা</span></div>
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-slide active" data-slide="0">
+          <div class="hero-bg hero-bg-1"></div>
+          <div class="container hero-content">
+            <span class="hero-eyebrow">✦ দ্বীনি ও আধুনিক শিক্ষার সমন্বয়</span>
+            <h1 class="hero-title">আপনার সন্তানের জন্য <span class="gold">আদর্শ শিক্ষা প্রতিষ্ঠান</span></h1>
+            <p class="hero-desc">দারুসসালাম ইসলামিক একাডেমি — যেখানে কুরআন-সুন্নাহর আলোকে গড়ে ওঠে আগামীর আলেম, হাফেজ ও আদর্শ নাগরিক।</p>
+            <div class="hero-actions">
+              <a href="#admission" class="btn btn-primary">ভর্তি আবেদন করুন</a>
+              <a href="#programs" class="btn btn-outline-light">প্রোগ্রাম দেখুন</a>
+            </div>
           </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-card">
-            <div class="hero-card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <div class="hero-slide" data-slide="1">
+          <div class="hero-bg hero-bg-2"></div>
+          <div class="container hero-content">
+            <span class="hero-eyebrow">✦ আন্তর্জাতিক মানের শিক্ষা</span>
+            <h1 class="hero-title">কুরআন হিফজ <span class="gold">বিশেষজ্ঞ হাফেজদের</span> তত্ত্বাবধানে</h1>
+            <p class="hero-desc">দক্ষ হাফেজ শিক্ষকদের তত্ত্বাবধানে পূর্ণাঙ্গ কুরআন হিফজ প্রোগ্রাম, সাথে আধুনিক শিক্ষার সমন্বয়।</p>
+            <div class="hero-actions">
+              <a href="#programs" class="btn btn-primary">হিফজ প্রোগ্রাম</a>
+              <a href="#contact" class="btn btn-outline-light">যোগাযোগ করুন</a>
             </div>
-            <h3>কুরআন হিফজ</h3>
-            <p>বিশেষজ্ঞ হাফেজ শিক্ষকদের তত্ত্বাবধানে হিফজুল কুরআন প্রোগ্রাম।</p>
+          </div>
+        </div>
+        <div class="hero-slide" data-slide="2">
+          <div class="hero-bg hero-bg-3"></div>
+          <div class="container hero-content">
+            <span class="hero-eyebrow">✦ ২০+ অভিজ্ঞ শিক্ষক</span>
+            <h1 class="hero-title">আধুনিক শিক্ষা <span class="gold">ইসলামিক মূল্যবোধের</span> সাথে</h1>
+            <p class="hero-desc">বাংলা, ইংরেজি, গণিত, বিজ্ঞান ও কম্পিউটার শিক্ষার সাথে ইসলামিক মূল্যবোধের সমন্বয়ে গড়ে উঠুক আগামী প্রজন্ম।</p>
+            <div class="hero-actions">
+              <a href="#about" class="btn btn-primary">আরও জানুন</a>
+              <a href="#faculty" class="btn btn-outline-light">শিক্ষকমণ্ডলী</a>
+            </div>
+          </div>
+        </div>
+
+        <button class="slider-arrow slider-prev" id="sliderPrev" aria-label="Previous slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="slider-arrow slider-next" id="sliderNext" aria-label="Next slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Slides">
+          <button type="button" class="slider-dot active" data-goto="0" aria-label="Slide 1"></button>
+          <button type="button" class="slider-dot" data-goto="1" aria-label="Slide 2"></button>
+          <button type="button" class="slider-dot" data-goto="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS COUNTER ============ -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid" id="statsGrid">
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="stat-num" data-count="500">0</div>
+            <div class="stat-label">শিক্ষার্থী</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="stat-num" data-count="20">0</div>
+            <div class="stat-label">অভিজ্ঞ শিক্ষক</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="stat-num" data-count="10">0</div>
+            <div class="stat-label">বছরের অভিজ্ঞতা</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div class="stat-num" data-count="50">0</div>
+            <div class="stat-label">হাফেজ শিক্ষার্থী</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- আমাদের সম্পর্কে -->
+    <!-- ============ PROGRAMS ============ -->
+    <section class="section programs" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">আমাদের প্রোগ্রাম</span>
+          <h2 class="section-title">একাডেমিক প্রোগ্রামসমূহ</h2>
+          <p class="section-desc">দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে প্রতিটি শিক্ষার্থীর জন্য উপযোগী প্রোগ্রাম।</p>
+        </div>
+
+        <div class="program-tabs" role="tablist">
+          <button type="button" class="program-tab active" data-filter="all">সব</button>
+          <button type="button" class="program-tab" data-filter="school">স্কুল</button>
+          <button type="button" class="program-tab" data-filter="madrasa">মাদরাসা</button>
+          <button type="button" class="program-tab" data-filter="hifz">হিফজ</button>
+        </div>
+
+        <div class="programs-grid" id="programsGrid">
+          <article class="program-card" data-category="school">
+            <div class="program-image program-img-1">
+              <span class="program-tag">স্কুল</span>
+            </div>
+            <div class="program-body">
+              <h3>প্রাক-প্রাথমিক ও প্রাথমিক</h3>
+              <p>প্রি-প্লে থেকে পঞ্চম শ্রেণি পর্যন্ত আধুনিক ও দ্বীনি শিক্ষার সমন্বয়।</p>
+              <div class="program-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> ৫ বছর</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> ২৫০+</span>
+              </div>
+              <a href="#" class="program-link">বিস্তারিত <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="hifz madrasa">
+            <div class="program-image program-img-2">
+              <span class="program-tag gold">হিফজ</span>
+            </div>
+            <div class="program-body">
+              <h3>হিফজুল কুরআন</h3>
+              <p>বিশেষজ্ঞ হাফেজ শিক্ষকদের তত্ত্বাবধানে পূর্ণাঙ্গ কুরআন হিফজ প্রোগ্রাম।</p>
+              <div class="program-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> ৩-৪ বছর</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> ৫০+</span>
+              </div>
+              <a href="#" class="program-link">বিস্তারিত <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="madrasa">
+            <div class="program-image program-img-3">
+              <span class="program-tag">মাদরাসা</span>
+            </div>
+            <div class="program-body">
+              <h3>মহিলা মাদরাসা</h3>
+              <p>বালিকাদের জন্য পৃথক শাখায় দ্বীনি শিক্ষা ও আধুনিক পাঠ্যক্রম।</p>
+              <div class="program-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> ৫ বছর</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> ১৫০+</span>
+              </div>
+              <a href="#" class="program-link">বিস্তারিত <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="madrasa">
+            <div class="program-image program-img-4">
+              <span class="program-tag">মাদরাসা</span>
+            </div>
+            <div class="program-body">
+              <h3>দাওরা ও আলিম</h3>
+              <p>উচ্চতর ইসলামিক শিক্ষা — দাওরা হাদিস ও আলিম কোর্স।</p>
+              <div class="program-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> ৭ বছর</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> ৮০+</span>
+              </div>
+              <a href="#" class="program-link">বিস্তারিত <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="school">
+            <div class="program-image program-img-5">
+              <span class="program-tag">স্কুল</span>
+            </div>
+            <div class="program-body">
+              <h3>আধুনিক শিক্ষা</h3>
+              <p>বাংলা, ইংরেজি, গণিত, বিজ্ঞান ও কম্পিউটার শিক্ষার আধুনিক কারিকুলাম।</p>
+              <div class="program-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> ১০ বছর</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> ৩০০+</span>
+              </div>
+              <a href="#" class="program-link">বিস্তারিত <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="hifz">
+            <div class="program-image program-img-6">
+              <span class="program-tag gold">হিফজ</span>
+            </div>
+            <div class="program-body">
+              <h3>তাহফিজুল কুরআন</h3>
+              <p>সকাল-বিকাল ক্লাসের মাধ্যমে দ্রুত হিফজ সম্পন্ন করার বিশেষ প্রোগ্রাম।</p>
+              <div class="program-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> ২ বছর</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> ৪০+</span>
+              </div>
+              <a href="#" class="program-link">বিস্তারিত <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
     <section class="section about" id="about">
       <div class="container">
-        <div class="section-header">
-          <span class="section-badge">আমাদের পরিচয়</span>
-          <h2 class="section-title">দারুসসালাম সম্পর্কে</h2>
-          <p class="section-desc">আমরা বিশ্বাস করি প্রকৃত শিক্ষা হলো দ্বীনি ও আধুনিক শিক্ষার সমন্বয়।</p>
-        </div>
-        <div class="about-grid">
-          <div class="about-card">
-            <div class="about-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <div class="about-layout">
+          <div class="about-visual">
+            <div class="about-image-stack">
+              <div class="about-img about-img-main"></div>
+              <div class="about-img about-img-small"></div>
+              <div class="about-badge">
+                <strong>১০+</strong>
+                <span>বছরের অভিজ্ঞতা</span>
+              </div>
             </div>
-            <h3>আমাদের লক্ষ্য</h3>
-            <p>কুরআন ও সুন্নাহর আলোকে শিক্ষার্থীদের চরিত্র গঠন এবং আধুনিক জ্ঞান-বিজ্ঞানে দক্ষ করে তোলা।</p>
           </div>
-          <div class="about-card">
-            <div class="about-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <div class="about-content">
+            <span class="section-badge">আমাদের পরিচয়</span>
+            <h2 class="section-title left">দারুসসালাম ইসলামিক একাডেমি</h2>
+            <p class="section-desc left">দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে একটি আদর্শ শিক্ষাপ্রতিষ্ঠান। আমরা বিশ্বাস করি প্রকৃত শিক্ষা হলো কুরআন-সুন্নাহর আলোকে চরিত্র গঠন এবং আধুনিক জ্ঞান-বিজ্ঞানে দক্ষতা অর্জন।</p>
+
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h4>দ্বীনি ও আধুনিক শিক্ষার সমন্বয়</h4>
+                  <p>কুরআন-সুন্নাহর সাথে আধুনিক বিজ্ঞান ও প্রযুক্তি শিক্ষা।</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h4>অভিজ্ঞ ও যোগ্য শিক্ষকমণ্ডলী</h4>
+                  <p>হাফেজ, মাওলানা ও আধুনিক শিক্ষাবিদদের সমন্বিত প্যানেল।</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h4>নিরাপদ ও সুশৃঙ্খল ক্যাম্পাস</h4>
+                  <p>সিসিটিভি ও নিরাপত্তা ব্যবস্থাসহ নিরাপদ শিক্ষার পরিবেশ।</p>
+                </div>
+              </div>
             </div>
-            <h3>অভিজ্ঞ শিক্ষকমণ্ডলী</h3>
-            <p>দীর্ঘ অভিজ্ঞতাসম্পন্ন হাফেজ, মাওলানা ও আধুনিক শিক্ষাবিদদের সমন্বয়ে গঠিত শিক্ষক প্যানেল।</p>
-          </div>
-          <div class="about-card">
-            <div class="about-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            </div>
-            <h3>আধুনিক শিক্ষা</h3>
-            <p>বাংলা, ইংরেজি, গণিত ও বিজ্ঞানসহ জাতীয় শিক্ষাক্রমের সব বিষয় অন্তর্ভুক্ত।</p>
+
+            <a href="#" class="btn btn-primary">আরও জানুন</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- একাডেমিক বিভাগ -->
-    <section class="section academics" id="academics">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-badge">শিক্ষা কার্যক্রম</span>
-          <h2 class="section-title">আমাদের একাডেমিক বিভাগসমূহ</h2>
-        </div>
-        <div class="academics-grid">
-          <div class="academic-card">
-            <span class="academic-tag">স্কুল</span>
-            <h3>প্রাক-প্রাথমিক ও প্রাথমিক</h3>
-            <p>প্রি-প্লে, প্লে ও নার্সারি থেকে শুরু করে প্রাথমিক স্তর পর্যন্ত আধুনিক ও দ্বীনি শিক্ষার সমন্বয়।</p>
-          </div>
-          <div class="academic-card">
-            <span class="academic-tag">মাদরাসা</span>
-            <h3>হিফজুল কুরআন</h3>
-            <p>বিশেষজ্ঞ হাফেজদের তত্ত্বাবধানে পূর্ণাঙ্গ কুরআন হিফজ প্রোগ্রাম।</p>
-          </div>
-          <div class="academic-card">
-            <span class="academic-tag">মাদরাসা</span>
-            <h3>দারুসসালাম মহিলা মাদরাসা</h3>
-            <p>বালিকাদের জন্য পৃথক শাখায় দ্বীনি শিক্ষা ও আধুনিক পাঠ্যক্রম।</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- শিক্ষকমণ্ডলী -->
-    <section class="section teachers" id="teachers">
+    <!-- ============ FACULTY ============ -->
+    <section class="section faculty" id="faculty">
       <div class="container">
         <div class="section-header">
           <span class="section-badge">আমাদের গর্ব</span>
-          <h2 class="section-title">সম্মানিত শিক্ষকমণ্ডলী</h2>
+          <h2 class="section-title">শিক্ষকমণ্ডলী</h2>
+          <p class="section-desc">দীর্ঘ অভিজ্ঞতাসম্পন্ন যোগ্য ও প্রশিক্ষিত শিক্ষকবৃন্দ।</p>
         </div>
-        <div class="teachers-grid">
 
-          <div class="teacher-card">
-            <div class="teacher-avatar">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <div class="faculty-filter">
+          <button type="button" class="faculty-btn active" data-faculty="all">সব</button>
+          <button type="button" class="faculty-btn" data-faculty="hafez">হাফেজ</button>
+          <button type="button" class="faculty-btn" data-faculty="mowlana">মাওলানা</button>
+          <button type="button" class="faculty-btn" data-faculty="female">শিক্ষিকা</button>
+        </div>
+
+        <div class="faculty-grid" id="facultyGrid">
+          <article class="faculty-card" data-faculty="hafez mowlana">
+            <div class="faculty-avatar faculty-avatar-1">
+              <span>হা</span>
             </div>
-            <h3>হাফেজ মাওলানা মুফতি তারেক জামিল</h3>
-            <p class="teacher-role">প্রধান শিক্ষক</p>
-            <a href="tel:01735968482" class="teacher-phone">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              01735-968482
-            </a>
-          </div>
-
-          <div class="teacher-card">
-            <div class="teacher-avatar">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <div class="faculty-info">
+              <h3>হাফেজ মাওলানা মুফতি তারেক জামিল</h3>
+              <p class="faculty-role">প্রধান শিক্ষক</p>
+              <p class="faculty-bio">দাওরা হাদিস, ফিকহ ও হিফজে অভিজ্ঞ। ১০+ বছরের শিক্ষকতা অভিজ্ঞতা।</p>
+              <a href="tel:01735968482" class="faculty-phone">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                01735-968482
+              </a>
             </div>
-            <h3>মাওলানা মাসুম বিল্লাহ</h3>
-            <p class="teacher-role">শিক্ষক</p>
-            <a href="tel:01701901976" class="teacher-phone">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              01701-901976
-            </a>
-          </div>
+          </article>
 
-          <div class="teacher-card">
-            <div class="teacher-avatar">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <article class="faculty-card" data-faculty="mowlana">
+            <div class="faculty-avatar faculty-avatar-2"><span>মা</span></div>
+            <div class="faculty-info">
+              <h3>মাওলানা মাসুম বিল্লাহ</h3>
+              <p class="faculty-role">সিনিয়র শিক্ষক</p>
+              <p class="faculty-bio">আরবি ও ইসলামিক স্টাডিজে বিশেষজ্ঞ। ৮ বছরের অভিজ্ঞতা।</p>
+              <a href="tel:01701901976" class="faculty-phone">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                01701-901976
+              </a>
             </div>
-            <h3>মাওলানা আব্দুর রহিম</h3>
-            <p class="teacher-role">শিক্ষক</p>
-            <a href="tel:01760965572" class="teacher-phone">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              01760-965572
-            </a>
-          </div>
+          </article>
 
-          <div class="teacher-card">
-            <div class="teacher-avatar">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <article class="faculty-card" data-faculty="mowlana">
+            <div class="faculty-avatar faculty-avatar-3"><span>আ</span></div>
+            <div class="faculty-info">
+              <h3>মাওলানা আব্দুর রহিম</h3>
+              <p class="faculty-role">শিক্ষক</p>
+              <p class="faculty-bio">হাদিস ও তাফসির বিষয়ে অভিজ্ঞ। ৭ বছরের শিক্ষকতা অভিজ্ঞতা।</p>
+              <a href="tel:01760965572" class="faculty-phone">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                01760-965572
+              </a>
             </div>
-            <h3>মাওলানা শফিউল্লাহ</h3>
-            <p class="teacher-role">শিক্ষক</p>
-            <a href="tel:01973449301" class="teacher-phone">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              01973-449301
-            </a>
-          </div>
+          </article>
 
-          <div class="teacher-card">
-            <div class="teacher-avatar">
-              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <article class="faculty-card" data-faculty="mowlana">
+            <div class="faculty-avatar faculty-avatar-4"><span>শ</span></div>
+            <div class="faculty-info">
+              <h3>মাওলানা শফিউল্লাহ</h3>
+              <p class="faculty-role">শিক্ষক</p>
+              <p class="faculty-bio">ফিকহ ও আরবি সাহিত্যে বিশেষজ্ঞ। ৬ বছরের অভিজ্ঞতা।</p>
+              <a href="tel:01973449301" class="faculty-phone">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                01973-449301
+              </a>
             </div>
-            <h3>দিলশাদ কামরুন্নাহার</h3>
-            <p class="teacher-role">শিক্ষিকা</p>
-            <a href="tel:01915833178" class="teacher-phone">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              01915-833178
-            </a>
-          </div>
+          </article>
 
+          <article class="faculty-card" data-faculty="female">
+            <div class="faculty-avatar faculty-avatar-5"><span>দি</span></div>
+            <div class="faculty-info">
+              <h3>দিলশাদ কামরুন্নাহার</h3>
+              <p class="faculty-role">শিক্ষিকা</p>
+              <p class="faculty-bio">বাংলা ও ইংরেজি বিষয়ে অভিজ্ঞ শিক্ষিকা। ৫ বছরের অভিজ্ঞতা।</p>
+              <a href="tel:01915833178" class="faculty-phone">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                01915-833178
+              </a>
+            </div>
+          </article>
+
+          <article class="faculty-card" data-faculty="hafez">
+            <div class="faculty-avatar faculty-avatar-6"><span>সা</span></div>
+            <div class="faculty-info">
+              <h3>হাফেজ সাইফুল ইসলাম</h3>
+              <p class="faculty-role">হিফজ শিক্ষক</p>
+              <p class="faculty-bio">পূর্ণ কুরআন হাফেজ, ৫ বছরের হিফজ শিক্ষকতা অভিজ্ঞতা।</p>
+              <a href="tel:01701901976" class="faculty-phone">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                01701-901976
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- যোগাযোগ / CTA -->
+    <!-- ============ EVENTS ============ -->
+    <section class="section events" id="events">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">আসন্ন কার্যক্রম</span>
+          <h2 class="section-title">ইভেন্ট ও কার্যক্রম</h2>
+        </div>
+        <div class="events-grid">
+          <article class="event-card">
+            <div class="event-date">
+              <strong>১৫</strong>
+              <span>ডিসেম্বর</span>
+            </div>
+            <div class="event-body">
+              <span class="event-cat">প্রতিযোগিতা</span>
+              <h3>বার্ষিক কুরআন তিলাওয়াত প্রতিযোগিতা</h3>
+              <p>শিক্ষার্থীদের মাঝে কুরআন তিলাওয়াতের দক্ষতা যাচাই ও পুরস্কার বিতরণ।</p>
+              <div class="event-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> সকাল ৯টা</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> মূল ক্যাম্পাস</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-date">
+              <strong>২৫</strong>
+              <span>ডিসেম্বর</span>
+            </div>
+            <div class="event-body">
+              <span class="event-cat">সমাবেশ</span>
+              <h3>বার্ষিক ইসলামিক সম্মেলন</h3>
+              <p>বিশিষ্ট আলেমদের উপস্থিতিতে বার্ষিক ইসলামিক সম্মেলন ও দোয়া মাহফিল।</p>
+              <div class="event-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> বিকাল ৩টা</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> মূল মিলনায়তন</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-date">
+              <strong>০৫</strong>
+              <span>জানুয়ারি</span>
+            </div>
+            <div class="event-body">
+              <span class="event-cat">ভর্তি</span>
+              <h3>নতুন শিক্ষাবর্ষের ভর্তি শুরু</h3>
+              <p>২০২৫-২০২৬ শিক্ষাবর্ষের ভর্তি কার্যক্রম শুরু। সীমিত আসন।</p>
+              <div class="event-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> সকাল ৮টা</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ভর্তি অফিস</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-badge gold">শিক্ষার্থী ও অভিভাবকদের মতামত</span>
+          <h2 class="section-title">তারা যা বলেন</h2>
+        </div>
+
+        <div class="testimonial-slider" id="testimonialSlider">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card">
+              <div class="testimonial-quote">"</div>
+              <p>দারুসসালাম আমার সন্তানের চরিত্র ও শিক্ষায় বিশাল পরিবর্তন এনেছে। দ্বীনি ও আধুনিক শিক্ষার এই সমন্বয় সত্যিই প্রশংসনীয়।</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">আ</div>
+                <div>
+                  <strong>আব্দুল করিম</strong>
+                  <span>অভিভাবক</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-quote">"</div>
+              <p>এখানকার শিক্ষকরা অত্যন্ত যত্নশীল। আমার সন্তান এখানে হিফজ সম্পন্ন করেছে, একইসাথে আধুনিক শিক্ষায়ও এগিয়ে আছে।</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">ফা</div>
+                <div>
+                  <strong>ফাতিমা বেগম</strong>
+                  <span>অভিভাবক</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-quote">"</div>
+              <p>দারুসসালামে পড়ে আমি কুরআন হাফেজ হতে পেরেছি এবং আধুনিক বিষয়েও ভালো ফল করেছি। আলহামদুলিল্লাহ।</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">রা</div>
+                <div>
+                  <strong>রাফি আহমেদ</strong>
+                  <span>শিক্ষার্থী</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button type="button" class="t-btn" id="tPrev" aria-label="Previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+            <button type="button" class="t-btn" id="tNext" aria-label="Next">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">ক্যাম্পাস জীবন</span>
+          <h2 class="section-title">ফটো গ্যালারি</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item gallery-1" data-caption="কুরআন ক্লাস"><span>কুরআন ক্লাস</span></button>
+          <button class="gallery-item gallery-2" data-caption="হিফজ সেশন"><span>হিফজ সেশন</span></button>
+          <button class="gallery-item gallery-3" data-caption="বার্ষিক সমাবেশ"><span>বার্ষিক সমাবেশ</span></button>
+          <button class="gallery-item gallery-4" data-caption="পুরস্কার বিতরণ"><span>পুরস্কার বিতরণ</span></button>
+          <button class="gallery-item gallery-5" data-caption="ক্রীড়া প্রতিযোগিতা"><span>ক্রীড়া প্রতিযোগিতা</span></button>
+          <button class="gallery-item gallery-6" data-caption="ইসলামিক সেমিনার"><span>ইসলামিক সেমিনার</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section class="cta-banner" id="admission">
+      <div class="container cta-inner">
+        <div class="cta-content">
+          <h2>২০২৫-২০২৬ শিক্ষাবর্ষে ভর্তি চলছে!</h2>
+          <p>সীমিত আসন। আজই আবেদন করুন এবং আপনার সন্তানের জন্য একটি উজ্জ্বল ভবিষ্যৎ নিশ্চিত করুন।</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-light">ভর্তি ফর্ম</a>
+          <a href="tel:01701901976" class="btn btn-outline-light">কল করুন</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">সাধারণ জিজ্ঞাসা</span>
+          <h2 class="section-title">প্রশ্ন ও উত্তর</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <details class="faq-item">
+            <summary>ভর্তির জন্য কী কী যোগ্যতা প্রয়োজন?</summary>
+            <p>প্রাক-প্রাথমিকের জন্য বয়স ৪-৫ বছর। হিফজ প্রোগ্রামের জন্য প্রাথমিক যোগ্যতা: আরবি বর্ণমালা চেনা। প্রতিটি প্রোগ্রামের জন্য আলাদা যোগ্যতা নির্ধারিত রয়েছে। বিস্তারিত জানতে অফিসে যোগাযোগ করুন।</p>
+          </details>
+          <details class="faq-item">
+            <summary>মাসিক ফি কত?</summary>
+            <p>প্রোগ্রামভেদে মাসিক ফি ভিন্ন। প্রাক-প্রাথমিক: ২,০০০ টাকা, প্রাথমিক: ২,৫০০ টাকা, হিফজ: ৩,০০০ টাকা। ভর্তি ফি ও অন্যান্য খরচের জন্য অফিসে যোগাযোগ করুন।</p>
+          </details>
+          <details class="faq-item">
+            <summary>ভর্তির জন্য কী কী কাগজপত্র লাগবে?</summary>
+            <p>জন্ম নিবন্ধন সনদ, পূর্ববর্তী স্কুলের প্রশংসাপত্র (যদি থাকে), অভিভাবকের জাতীয় পরিচয়পত্রের কপি এবং ২ কপি পাসপোর্ট সাইজ ছবি।</p>
+          </details>
+          <details class="faq-item">
+            <summary>ক্যাম্পাসে কি নিরাপত্তা ব্যবস্থা আছে?</summary>
+            <p>হ্যাঁ, আমাদের ক্যাম্পাসে সম্পূর্ণ সিসিটিভি নজরদারি, নিরাপত্তা প্রহরী এবং শিক্ষার্থীদের নিরাপদ যাতায়াতের ব্যবস্থা রয়েছে।</p>
+          </details>
+          <details class="faq-item">
+            <summary>হিফজ প্রোগ্রামে ভর্তির জন্য কী কী প্রয়োজন?</summary>
+            <p>শিক্ষার্থীর আরবি বর্ণমালা চেনা এবং প্রাথমিক কুরআন পড়ার দক্ষতা থাকতে হবে। ভর্তির পূর্বে একটি প্রাথমিক মূল্যায়ন পরীক্ষা নেওয়া হয়।</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERS ============ -->
+    <section class="partners" id="partners">
+      <div class="container">
+        <p class="partners-title">আমাদের সহযোগী প্রতিষ্ঠান</p>
+        <div class="partners-row">
+          <div class="partner-logo">আল-আজহার</div>
+          <div class="partner-logo">ইসলামিক ফাউন্ডেশন</div>
+          <div class="partner-logo">দারুল ইহসান</div>
+          <div class="partner-logo">মারকাজুল ফিকহ</div>
+          <div class="partner-logo">তামরিন ফাউন্ডেশন</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-content">
+          <h3>আমাদের নিউজলেটার সাবস্ক্রাইব করুন</h3>
+          <p>নতুন প্রোগ্রাম, ইভেন্ট ও ভর্তির তথ্য সরাসরি আপনার ইমেইলে পান।</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <div class="form-group">
+            <input type="email" id="newsletterEmail" placeholder="আপনার ইমেইল ঠিকানা" required aria-label="Email">
+            <button type="submit" class="btn btn-primary">
+              <span>সাবস্ক্রাইব</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+          <p class="form-msg" id="newsletterMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact">
       <div class="container">
-        <div class="contact-box">
-          <div class="contact-info">
-            <h2>আজই যোগাযোগ করুন</h2>
-            <p>ভর্তি সংক্রান্ত যেকোনো তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন।</p>
-            <ul class="contact-list">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <a href="tel:01701901976">01701-901976</a>
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                <a href="mailto:darussalamislamicschoolmadrasa@gmail.com">darussalamislamicschoolmadrasa@gmail.com</a>
-              </li>
-            </ul>
+        <div class="section-header">
+          <span class="section-badge">যোগাযোগ</span>
+          <h2 class="section-title">আমাদের সাথে যোগাযোগ করুন</h2>
+          <p class="section-desc">ভর্তি বা যেকোনো তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন।</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-cards">
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <h4>ফোন</h4>
+              <a href="tel:01701901976">01701-901976</a>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <h4>ইমেইল</h4>
+              <a href="mailto:info@darussalam.edu">info@darussalam.edu</a>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h4>ঠিকানা</h4>
+              <p>দারুসসালাম ক্যাম্পাস, বাংলাদেশ</p>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h4>অফিস সময়</h4>
+              <p>শনি-বৃহস্পতি: ৮টা - ৪টা</p>
+            </div>
           </div>
-          <a href="tel:01701901976" class="btn btn-light contact-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            এখনই কল করুন
-          </a>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="cf-name">নাম *</label>
+                <input type="text" id="cf-name" name="name" placeholder="আপনার নাম" required>
+              </div>
+              <div class="form-field">
+                <label for="cf-email">ইমেইল *</label>
+                <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="cf-phone">ফোন</label>
+                <input type="tel" id="cf-phone" name="phone" placeholder="01XXXXXXXXX">
+              </div>
+              <div class="form-field">
+                <label for="cf-subject">বিষয় *</label>
+                <input type="text" id="cf-subject" name="subject" placeholder="বিষয় লিখুন" required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="cf-message">বার্তা *</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="আপনার বার্তা লিখুন..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <span>বার্তা পাঠান</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-msg" id="contactMsg" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-text">
-          <strong>দারুসসালাম</strong>
-          <small>ইসলামিক স্কুল ও মাদরাসা</small>
-        </span>
-        <p>দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে একটি আদর্শ শিক্ষাপ্রতিষ্ঠান।</p>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-about">
+        <a href="#" class="logo">
+          <span class="logo-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C12 2 8 5 8 9c0 2 1.5 3.5 3 4V21H7a2 2 0 0 1-2-2V9l-3 4V7l3-3h2"/>
+              <path d="M12 2c0 0 4 3 4 7 0 2-1.5 3.5-3 4V21h4a2 2 0 0 0 2-2V9l3 4V7l-3-3h-2"/>
+            </svg>
+          </span>
+          <span class="logo-text"><strong>দারুসসালাম</strong><small>Islamic Academy</small></span>
+        </a>
+        <p>দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে একটি আদর্শ শিক্ষাপ্রতিষ্ঠান। কুরআন-সুন্নাহর আলোকে গড়ে উঠুক আগামী প্রজন্ম।</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12H16l-.4 3h-2.2v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-4-.5-5.9c-.3-1-1-1.7-2-2C18.6 3.6 12 3.6 12 3.6s-6.6 0-8.5.5c-1 .3-1.7 1-2 2C1 8 1 12 1 12s0 4 .5 5.9c.3 1 1 1.7 2 2 1.9.5 8.5.5 8.5.5s6.6 0 8.5-.5c1-.3 1.7-1 2-2 .5-1.9.5-5.9.5-5.9zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zM19 19h-3v-5.3c0-1.3-.5-2.2-1.6-2.2-.9 0-1.5.6-1.7 1.2-.1.2-.1.5-.1.8V19h-3V9h3v1.3a3 3 0 0 1 2.7-1.5c2 0 3.7 1.3 3.7 4.1z"/></svg></a>
+        </div>
       </div>
-      <div class="footer-links">
+      <div class="footer-col">
         <h4>দ্রুত লিংক</h4>
         <ul>
-          <li><a href="#home">হোম</a></li>
           <li><a href="#about">আমাদের সম্পর্কে</a></li>
-          <li><a href="#academics">একাডেমিক</a></li>
-          <li><a href="#teachers">শিক্ষকমণ্ডলী</a></li>
+          <li><a href="#programs">প্রোগ্রাম</a></li>
+          <li><a href="#faculty">শিক্ষকমণ্ডলী</a></li>
+          <li><a href="#events">ইভেন্ট</a></li>
+          <li><a href="#gallery">গ্যালারি</a></li>
         </ul>
       </div>
-      <div class="footer-contact">
+      <div class="footer-col">
+        <h4>প্রোগ্রাম</h4>
+        <ul>
+          <li><a href="#programs">প্রাক-প্রাথমিক</a></li>
+          <li><a href="#programs">প্রাথমিক শাখা</a></li>
+          <li><a href="#programs">হিফজুল কুরআন</a></li>
+          <li><a href="#programs">মহিলা মাদরাসা</a></li>
+          <li><a href="#programs">আধুনিক শিক্ষা</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
         <h4>যোগাযোগ</h4>
-        <p>📞 01701-901976</p>
-        <p>✉️ darussalamislamicschoolmadrasa@gmail.com</p>
+        <ul class="footer-contact">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            01701-901976
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@darussalam.edu
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            দারুসসালাম ক্যাম্পাস, বাংলাদেশ
+          </li>
+        </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="container">
-        <p>&copy; ২০২৫ দারুসসালাম ইসলামিক স্কুল ও মাদরাসা। সর্বস্বত্ব সংরক্ষিত।</p>
+        <p>&copy; <span id="year"></span> দারুসসালাম ইসলামিক একাডেমি। সর্বস্বত্ব সংরক্ষিত।</p>
+        <ul>
+          <li><a href="#">প্রাইভেসি পলিসি</a></li>
+          <li><a href="#">টার্মস</a></li>
+        </ul>
       </div>
     </div>
   </footer>
 
-  <!-- Main JavaScript -->
+  <!-- ============ FLOATING BUTTONS ============ -->
+  <a href="https://wa.me/8801701901976" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ============ COOKIE CONSENT ============ -->
+  <div class="cookie-consent" id="cookieConsent">
+    <p>আমরা আরও ভালো অভিজ্ঞতার জন্য কুকি ব্যবহার করি। <a href="#">আরও জানুন</a>।</p>
+    <button type="button" class="btn btn-primary btn-sm" id="cookieAccept">স্বীকার করুন</button>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="lightbox-content">
+      <div class="lightbox-image" id="lightboxImage"></div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
   <script src="js/main.js"></script>
 </body>
-        </html>
+</html>
